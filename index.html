@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <link rel="stylesheet" href="styles/style.css" />
+    <link rel="stylesheet" href="styles/lightbox.min.css" />
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+  </head>
+  <body>
+    <header class="header">
+      <a href="#" class="logo">Portfolio</a>
+
+      <nav class="navbar">
+        <a href="#" style="--i: 1" class="active">Home</a>
+        <a href="#about" style="--i: 2">About</a>
+        <a href="#services" style="--i: 3">Skill</a>
+        <a href="#skills" style="--i: 4">Portfolio</a>
+        <a href="#contact" style="--i: 5">Contact</a>
+      </nav>
+    </header>
+
+    <section class="home">
+      <div class="home-content">
+        <h3>Hello, World! Ich bin</h3>
+        <h1>Dumbrava Claudiu</h1>
+        <h3>Und ich bin ein <span class="text"></span></h3>
+        <p>
+          Junior Full-Stack Developer mit großer Motivation, neue Technologien
+          zu lernen und praxisnahe Weblösungen umzusetzen.
+        </p>
+
+        <div class="home-sci">
+          <a
+            href="https://www.facebook.com/claudiu.dumbrava"
+            style="--i: 7"
+            target="_blank"
+          >
+            <i class="fa-brands fa-facebook-f"></i>
+          </a>
+          <a
+            href="https://github.com/claudiu1987"
+            style="--i: 8"
+            target="_blank"
+          >
+            <i class="fa-brands fa-github"></i>
+          </a>
+          <a
+            href="https://www.youtube.com/@batissta23"
+            style="--i: 9"
+            target="_blank"
+          >
+            <i class="fa-brands fa-youtube"></i>
+          </a>
+          <a
+            href="https://www.linkedin.com/in/claudiu-dumbrava-5688023a4/"
+            target="_blank"
+            style="--i: 10"
+            ><i class="fa-brands fa-linkedin"></i
+          ></a>
+        </div>
+        <a href="#about" class="btn-box">Mehr über mich</a>
+      </div>
+      <div class="hero-image">
+        <div class="glow">
+          <img src="images/poza 2.jpg" alt="Profil" />
+        </div>
+      </div>
+    </section>
+
+    <!-- About me -->
+    <section
+      class="about"
+      id="about"
+      style="
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        max-width: 800px;
+        margin: 40px auto;
+        line-height: 1.6;
+      "
+    >
+      <div class="about-text">
+        <h2>Über <span>mich</span></h2>
+        <h4>Full Stack Developer</h4>
+        <p>
+          Ich bin ein leidenschaftlicher Full Stack Developer mit Fokus auf die
+          Entwicklung moderner Webanwendungen. Ich verfüge über Erfahrung in der
+          Erstellung intuitiver Benutzeroberflächen sowie effizienter
+          Backend-Lösungen. Gerne setze ich Ideen in funktionale digitale
+          Produkte um und arbeite dabei mit Technologien wie HTML, CSS,
+          JavaScript und modernen Frameworks.
+        </p>
+        <p>
+          Ich bin lösungsorientiert, detailgenau und stets motiviert, neue
+          Technologien zu erlernen, um meine technischen und beruflichen
+          Fähigkeiten kontinuierlich weiterzuentwickeln.
+        </p>
+        <a href="./lebenslauf/lebenslauf_claudiu.pdf" class="btn-box" download>
+          Download Lebenslauf
+        </a>
+      </div>
+    </section>
+
+    <!-- services -->
+
+    <section>
+      <div class="services" id="services">
+        <div class="container">
+          <h1 class="sub-title">My <span>Services</span></h1>
+          <div class="services-list">
+            <div>
+              <i class="fa-solid fa-code" style="color: #00eeff"></i>
+              <h2>Front-end Development</h2>
+              <p class="beschreibung">
+                Verantwortlich für die Entwicklung und Umsetzung moderner
+                Benutzeroberflächen für Webanwendungen. Erfahrung in der Arbeit
+                mit HTML, CSS und JavaScript zur Erstellung responsiver und
+                benutzerfreundlicher Designs. Sicherstellung der Kompatibilität
+                mit verschiedenen Browsern und Endgeräten sowie enge
+                Zusammenarbeit mit Design- und Back-End-Teams zur Optimierung
+                der Nutzererfahrung.
+              </p>
+              <a href="#" class="read">lern more</a>
+            </div>
+            <div>
+              <i class="fa-solid fa-server" style="color: #00eeff"></i>
+              <h2>Back-end Development</h2>
+              <p class="beschreibung">
+                Kenntnisse in der Entwicklung serverseitiger Webanwendungen mit
+                PHP und MySQL. Mitarbeit bei der Erstellung und Verwaltung von
+                Datenbanken sowie Unterstützung bei der Implementierung
+                grundlegender Backend-Funktionalitäten in Zusammenarbeit mit
+                Front-End-Entwicklern
+              </p>
+              <a href="#" class="read">lern more</a>
+            </div>
+            <div>
+              <i class="fa-brands fa-apple" style="color: #00eeff"></i>
+              <h2>UI/UX Design</h2>
+              <p class="beschreibung">
+                Grundkenntnisse in der Gestaltung benutzerfreundlicher
+                Benutzeroberflächen für Web- und Mobile-Anwendungen. Erstellung
+                von Wireframes und Prototypen mit Figma sowie visuelle
+                Gestaltung mit Adobe Photoshop. Interesse an nutzerzentriertem
+                Design und kontinuierlicher Weiterentwicklung.
+              </p>
+              <a href="#" class="read">lern more</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <main>
+      <h1 class="sub-title">My <span>Skills</span></h1>
+      <section class="skillz">
+        <div class="container1" id="skills">
+          <h1 class="heading1">Technische Skills</h1>
+          <div class="Technical-bars">
+            <div class="bar">
+              <i style="color: #c95d2e" class="fa-brands fa-html5"></i>
+              <div class="info">
+                <span>HTML</span>
+              </div>
+              <div class="progress-line html">
+                <span></span>
+              </div>
+            </div>
+            <div class="bar">
+              <i style="color: #147bbc" class="fa-brands fa-css3"></i>
+              <div class="info">
+                <span>CSS</span>
+              </div>
+              <div class="progress-line css">
+                <span></span>
+              </div>
+            </div>
+            <div class="bar">
+              <i style="color: #bad813" class="fa-brands fa-js"></i>
+              <div class="info">
+                <span>Javascript</span>
+              </div>
+              <div class="progress-line javascript">
+                <span></span>
+              </div>
+            </div>
+            <div class="bar">
+              <i style="color: #540283" class="fa-brands fa-bootstrap"></i>
+              <div class="info">
+                <span>Bootstrap</span>
+              </div>
+              <div class="progress-line bootstrap">
+                <span></span>
+              </div>
+            </div>
+            <div class="bar">
+              <i style="color: #09cddb" class="fa-solid fa-wind"></i>
+              <div class="info">
+                <span>Tailwind</span>
+              </div>
+              <div class="progress-line tailwind">
+                <span></span>
+              </div>
+            </div>
+            <div class="bar">
+              <i style="color: #443db1" class="fa-brands fa-php"></i>
+              <div class="info">
+                <span>PHP</span>
+              </div>
+              <div class="progress-line php">
+                <span></span>
+              </div>
+            </div>
+            <div class="bar">
+              <i style="color: #147bbc" class="fa-solid fa-database"></i>
+              <div class="info">
+                <span>MYSQL</span>
+              </div>
+              <div class="progress-line mysql">
+                <span></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="container1 container2">
+          <h1 class="heading1">Professional Skills</h1>
+          <div class="radial-bars">
+            <div class="radial-bar">
+              <svg x="0px" y="0px" viewBox="0 0 200 200">
+                <circle class="progress-bar" cx="100" cy="100" r="80"></circle>
+                <circle class="path path-1" cx="100" cy="100" r="80"></circle>
+              </svg>
+              <div class="percentage">90%</div>
+              <div class="text">Kreativität</div>
+            </div>
+            <div class="radial-bar">
+              <svg x="0px" y="0px" viewBox="0 0 200 200">
+                <circle class="progress-bar" cx="100" cy="100" r="80"></circle>
+                <circle class="path path-2" cx="100" cy="100" r="80"></circle>
+              </svg>
+              <div class="percentage">85%</div>
+              <div class="text">Kommunikation</div>
+            </div>
+            <div class="radial-bar">
+              <svg x="0px" y="0px" viewBox="0 0 200 200">
+                <circle class="progress-bar" cx="100" cy="100" r="80"></circle>
+                <circle class="path path-3" cx="100" cy="100" r="80"></circle>
+              </svg>
+              <div class="percentage">75%</div>
+              <div class="text">Problem lösen</div>
+            </div>
+            <div class="radial-bar">
+              <svg x="0px" y="0px" viewBox="0 0 200 200">
+                <circle class="progress-bar" cx="100" cy="100" r="80"></circle>
+                <circle class="path path-4" cx="100" cy="100" r="80"></circle>
+              </svg>
+              <div class="percentage">100%</div>
+              <div class="text">Teamwork</div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Portfolio Section -->
+    <div class="portfolio">
+      <div class="portfolio-container">
+        <div class="portfolio-header">
+          <h4 class="portfolio-subtitle">Portfolio</h4>
+          <hr class="portfolio-divider" />
+          <h2 class="portfolio-title">Hier sind ein paar meiner Projekte</h2>
+        </div>
+
+        <div class="portfolio-grid">
+          <!-- Project 1 -->
+          <div class="portfolio-item">
+            <div class="project">
+              <a
+                href="images/photography.png"
+                data-lightbox="images"
+                data-title="Photography Masterclass"
+              >
+                <img src="images/photography.png" alt="Bild von Project" />
+              </a>
+              <div class="project-links">
+                <a
+                  href="https://photography-nature.netlify.app/"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  Webseite besuchen
+                </a>
+                <a
+                  href="https://github.com/claudiu1987/PHOTOGRAPHY"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  <i
+                    class="fa-brands fa-github"
+                    style="color: #781bad; font-size: 25px"
+                  ></i>
+                </a>
+              </div>
+            </div>
+          </div>
+          <!-- Project 2 -->
+          <div class="portfolio-item">
+            <div class="project">
+              <a
+                href="images/swipe.png"
+                data-lightbox="images"
+                data-title="Swipe Website"
+              >
+                <img src="images/swipe.png" alt="Bild von Project" />
+              </a>
+              <div class="project-links">
+                <a
+                  href="https://swipe-rose.vercel.app/"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  Webseite besuchen
+                </a>
+                <a
+                  href="https://github.com/claudiu1987/SWIPE"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  <i
+                    class="fa-brands fa-github"
+                    style="color: #781bad; font-size: 25px"
+                  ></i>
+                </a>
+              </div>
+            </div>
+          </div>
+          <!-- Projekt 3 -->
+          <div class="portfolio-item">
+            <div class="project">
+              <a
+                href="images/vera.png"
+                data-lightbox="images"
+                data-title="Vera Website"
+              >
+                <img src="images/vera.png" alt="Bild von Project" />
+              </a>
+              <div class="project-links">
+                <a
+                  href="https://vera-pearl.vercel.app/"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  Webseite besuchen
+                </a>
+                <a
+                  href="https://github.com/claudiu1987/Vera"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  <i
+                    class="fa-brands fa-github"
+                    style="color: #781bad; font-size: 25px"
+                  ></i>
+                </a>
+              </div>
+            </div>
+          </div>
+          <!-- Projekt 4 -->
+          <div class="portfolio-item">
+            <div class="project">
+              <a
+                href="images/blog-mastery.png"
+                data-lightbox="images"
+                data-title="Blog Mastery"
+              >
+                <img src="images/blog-mastery.png" alt="Bild von Project" />
+              </a>
+              <div class="project-links">
+                <a
+                  href="https://ebook-website-seven-lac.vercel.app/index.html"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  Webseite besuchen
+                </a>
+                <a
+                  href="https://github.com/claudiu1987/bookmark"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  <i
+                    class="fa-brands fa-github"
+                    style="color: #781bad; font-size: 25px"
+                  ></i>
+                </a>
+              </div>
+            </div>
+          </div>
+          <!-- Projekt 5 -->
+          <div class="portfolio-item">
+            <div class="project">
+              <a
+                href="images/tutor.png"
+                data-lightbox="images"
+                data-title="Tutor Website"
+              >
+                <img src="images/tutor.png" alt="Bild von Project" />
+              </a>
+              <div class="project-links">
+                <a
+                  href="https://tutor-website-zeta-ochre.vercel.app/"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  Webseite besuchen
+                </a>
+                <a
+                  href="https://github.com/claudiu1987/tutor"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  <i
+                    class="fa-brands fa-github"
+                    style="color: #781bad; font-size: 25px"
+                  ></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="portfolio-item">
+            <div class="project">
+              <a
+                href="images/yavin.png"
+                data-lightbox="images"
+                data-title="Yavin Website"
+              >
+                <img src="images/yavin.png" alt="Bild von Project" />
+              </a>
+              <div class="project-links">
+                <a
+                  href="https://yavin-seven.vercel.app/"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  Webseite besuchen
+                </a>
+                <a
+                  href="https://github.com/claudiu1987/YAVIN"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  <i
+                    class="fa-brands fa-github"
+                    style="color: #781bad; font-size: 25px"
+                  ></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- contact me section -->
+    <section class="contact" id="contact">
+      <div class="contact-text">
+        <h2>Kontaktiere <span>mich</span></h2>
+        <h4>Lass und zusammenarbeiten</h4>
+        <div class="contact-list">
+          <li>
+            <i
+              class="fa-solid fa-paper-plane fa-rotate-by"
+              style="--fa-rotate-angle: 50deg"
+            ></i>
+            claudiu_linz@yahoo.com
+          </li>
+          <li><i class="fa-solid fa-phone"></i> 06763709114</li>
+        </div>
+        <div class="contact-icons">
+          <a href="https://www.facebook.com/claudiu.dumbrava"
+            ><i class="fa-brands fa-facebook-f"></i
+          ></a>
+          <a href="https://wa.me/436763709114" target="_blank">
+            <i class="fa-brands fa-whatsapp"></i>
+          </a>
+          <a href="https://www.youtube.com/@batissta23" target="_blank"
+            ><i class="fa-brands fa-youtube"></i
+          ></a>
+          <a href="https://github.com/claudiu1987" target="_blank"
+            ><i class="fa-brands fa-github"></i
+          ></a>
+          <a
+            href="https://www.linkedin.com/in/claudiu-dumbrava-5688023a4/"
+            target="_blank"
+            ><i class="fa-brands fa-linkedin"></i
+          ></a>
+        </div>
+      </div>
+      <div class="contact-form">
+        <form action="https://formspree.io/f/mwvvkevv" method="POST">
+          <input type="text" placeholder="Name eingeben" required />
+          <input type="email" placeholder="Email eingeben" required />
+          <textarea
+            name="text"
+            cols="40"
+            rows="10"
+            placeholder="Ihre Nachricht hinterlassen"
+            required
+          ></textarea>
+          <input type="submit" value="submit" class="send" />
+        </form>
+      </div>
+    </section>
+    <footer>
+      <p>Created with passion by Dumbrava Claudiu © 2026</p>
+    </footer>
+    <button id="to-top" class="to-top-btn">
+      <img src="images/up-arrow.png" alt="up-arrow" />
+    </button>
+    <script src="js/lightbox-plus-jquery.min.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>
